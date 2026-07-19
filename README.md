@@ -1,14 +1,18 @@
 # 🔥 IPForge Recon Framework
 
+
 ## 🚀 Overview
 
 IPForge is an advanced Python-based reconnaissance framework designed for penetration testers and cybersecurity enthusiasts.
 
 It combines multiple networking and recon techniques into a single powerful CLI tool.
 
+
+
 ⚡ Why This Project?
 
 Most recon tools focus on one thing.
+
 
 IPForge combines:
 
@@ -17,7 +21,7 @@ IPForge combines:
 📂 Endpoint discovery
 🌍 Subdomain enumeration
 
-👉 All in one async-powered framework.
+👉 All-in-one async-powered framework.
 
 ---
 
@@ -81,6 +85,17 @@ IPForge combines:
 * Parallel scanning with rate control
 * Optimized for speed and stability
 
+---
+
+## 🧠 Learned
+
+* How WAF/CDN systems behave under different payloads
+* Importance of response-based analysis vs static detection
+* Async programming for high-performance recon tools
+* Practical networking concepts (DNS, encoding, IP formats)
+* Building modular offensive security tools
+
+ 
 ---
 
 ## 🛠️ Installation
